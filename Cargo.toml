@@ -1,0 +1,21 @@
+[package]
+name = "webpush"
+version = "0.1.0"
+edition = "2024"
+description = "Web Push (VAPID and aes128gcm encryption) as plain http::Requests, for any HTTP client."
+repository = "https://github.com/daaku/webpush-rs"
+license = "MIT"
+readme = "readme.md"
+keywords = ["webpush", "push", "notifications", "vapid", "rfc8291"]
+categories = ["web-programming", "cryptography"]
+
+[dependencies]
+aes-gcm = "0.11"
+base64 = "0.23"
+hkdf = "0.13"
+http = "1"
+p256 = { version = "0.14", features = ["ecdh", "ecdsa", "getrandom"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.11"
+thiserror = "2"
