@@ -1,6 +1,6 @@
 [package]
 name = "webpush"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Web Push (VAPID and aes128gcm encryption) as plain http::Requests, for any HTTP client."
 repository = "https://github.com/daaku/webpush-rs"
